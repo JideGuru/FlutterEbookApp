@@ -68,8 +68,8 @@ You can download from the appstore if you use an iPhone, iPad or a Mac with Sili
 
 ## 🔖 LICENCE
 
-[Apache-2.0](https://github.com/JideGuru/FlutterEbookApp/blob/master/LICENSE)
+[Apache-2.0](https://github.com/Suhayl99/FlutterEbookApp/README.md)
 
-<a href="https://github.com/JideGuru/FlutterEbookApp">
-        <img width="500" alt="Star History Chart" src="https://api.star-history.com/svg?repos=JideGuru/FlutterEbookApp&type=Date">
+<a href="https://github.com/Suhayl99/FlutterEbookApp">
+        <img width="500" alt="Star History Chart" src="https://api.star-history.com/svg?repos=Suhayl99/FlutterEbookApp&type=Date">
       </a>
